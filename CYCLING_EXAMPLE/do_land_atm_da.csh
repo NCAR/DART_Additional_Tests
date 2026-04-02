@@ -2,6 +2,7 @@
 
 # Namelist has output_sequential_prior_post fals and use_sequential_prior_post true
 cp LAND_ATM_DA_input.nml LAND_ATM/input.nml
+cp filter_output_list.txt filter_input_list.txt LAND_ATM/
 
 # Need the bhrhf table
 cp bnrhf_qceff_table.csv LAND_ATM/

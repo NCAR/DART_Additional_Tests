@@ -3,6 +3,7 @@
 # Namelist has output_sequential_prior_post true and use_sequential_prior_post false
 # Modify default L96 DA input.nml to have this, or just have one stashed
 cp ATM_ATM_DA_input.nml ATM_ATM/input.nml
+cp filter_input_list.txt filter_output_list.txt ATM_ATM/
 
 # Need the bhrhf table
 cp bnrhf_qceff_table.csv ATM_ATM/
