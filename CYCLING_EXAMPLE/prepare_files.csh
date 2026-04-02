@@ -38,3 +38,5 @@ cp ../init_conditions/LAND_L63/output_priorinf_sd.nc   LAND_ATM/output_postinf_s
 cp ../init_conditions/ATM_L96/ens_out*.nc ATM_LAND/
 cp ../init_conditions/LAND_L63/ens_out*.nc LAND_LAND/
 
+# Pop up a directory to where we started and end
+cd ..
