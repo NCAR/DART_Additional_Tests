@@ -1,5 +1,8 @@
 # Does the DA of ATM (L96) state being updated by ATM obs
 
+# Command line argument $1 is the ensemble size
+@ ens_size = $1
+
 # Namelist has output_sequential_prior_post true and use_sequential_prior_post false
 # Modify default L96 DA input.nml to have this, or just have one stashed
 cp ATM_ATM_DA_input.nml ATM_ATM/input.nml
@@ -12,8 +15,6 @@ cp bnrhf_qceff_table.csv ATM_ATM/
 cp ATM_ADV/obs_seq.out ATM_ATM/
 
 # Get the state ensembles from the ATM_ADV (ens_out_ there is prior for DA here)
-# Could make this an argument, but for demo just stick with 20 everywhere
-@ ens_size = 20
 
 @ ens_index = 1
 while($ens_index <= $ens_size)

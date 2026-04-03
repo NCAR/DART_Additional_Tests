@@ -1,5 +1,8 @@
 # Does the DA updating ATM (L96) state with LAND (L63) observations
 
+# Command line argument $1 is the ensemble size
+@ ens_size = $1
+
 # Namelist has output_sequential_prior_post true and use_sequential_prior_post false
 cp ATM_LAND_DA_input.nml ATM_LAND/input.nml
 cp filter_output_list.txt filter_input_list.txt ATM_LAND/
@@ -11,8 +14,6 @@ cp bnrhf_qceff_table.csv ATM_LAND/
 cp LAND_LAND/obs_seq.final ATM_LAND/obs_seq.out
 
 # Get the state ensembles from the ATM_LAND (ens_out_ there is prior for DA here)
-# Could make this an argument, but for demo just stick with 20 everywhere
-@ ens_size = 20
 
 @ ens_index = 1
 while($ens_index <= $ens_size)

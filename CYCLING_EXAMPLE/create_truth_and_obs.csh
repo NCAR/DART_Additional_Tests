@@ -5,8 +5,10 @@
 set L96_PATH = "../../DART/models/lorenz_96/work/"
 set L63_PATH = "../../DART/models/lorenz_63/work/"
 
+# Command line argument $1 is the number of cycles
+
 # Don't do more than 23 cycles to avoid time errors
-@ num_cycles = 3
+@ num_cycles = $1
 
 #------------------ LAND MODEL (L63) OBS ------------------------------------
 # Create  obs_seq.out files for each cycle of LAND (L63)
