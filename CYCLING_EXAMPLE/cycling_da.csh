@@ -4,7 +4,7 @@
 # Specify ensemble size; 20 is maximum number of files available
 @ ens_size = 20
 
-# Specify number of cycles
+# Specify number of cycles; no more than 23
 @ num_cycles = 7
 
 # Do initial creation of observation sequence files for each cycle

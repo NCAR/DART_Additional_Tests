@@ -14,6 +14,10 @@ mkdir ATM_LAND
 mkdir LAND_ATM
 
 # Create the files for prior and posterior inflation in each of the DA directories
+# The files in the init_conditions directory have inflation starting from a default
+# value. The priorinf files in init_conditions can be used for both the
+# priorinf and postinf values in the initial DA directories that are being
+# filled here. 
 cp ../init_conditions/ATM_L96/output_priorinf_mean.nc ATM_ATM/output_priorinf_mean.nc
 cp ../init_conditions/ATM_L96/output_priorinf_mean.nc ATM_ATM/output_postinf_mean.nc
 cp ../init_conditions/ATM_L96/output_priorinf_sd.nc   ATM_ATM/output_priorinf_sd.nc

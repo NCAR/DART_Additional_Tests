@@ -50,7 +50,7 @@ HERE
 $dartpath/lorenz_63/work/perfect_model_obs
 
    # Move the obs_seq files to the cycle directory
-   mv obs_seq.in obs_seq.out cycle_$cycle_index/LAND_OBS
+   mv obs_seq.in obs_seq.out true_state.nc cycle_$cycle_index/LAND_OBS
 
    mv perfect_output.nc perfect_input.nc
    
@@ -91,7 +91,7 @@ HERE
 $dartpath/lorenz_96/work/perfect_model_obs
 
    # Move the obs_seq files to the cycle directory
-   mv obs_seq.in obs_seq.out cycle_$cycle_index/ATM_OBS
+   mv obs_seq.in obs_seq.out true_state.nc cycle_$cycle_index/ATM_OBS
 
    mv perfect_output.nc perfect_input.nc
    
