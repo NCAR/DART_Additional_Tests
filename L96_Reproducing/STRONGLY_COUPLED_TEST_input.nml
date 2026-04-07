@@ -2,7 +2,7 @@
  /
 
 &algorithm_info_nml
-   qceff_table_filename = 'enkf_qceff_table.csv'
+   qceff_table_filename = 'bnrhf_qceff_table.csv'
    /
 
 &perfect_model_obs_nml
@@ -78,7 +78,7 @@
    inf_sd_initial_from_restart = .false.,                 .false.,
    inf_deterministic           = .true.,                  .true.,
    inf_initial                 = 1.8,                     2.0,
-   inf_lower_bound             = 1.0,                     1.0,
+   inf_lower_bound             = 1.0,                     0.0,
    inf_upper_bound             = 1000000.0,               1000000.0,
    inf_damping                 = 0.9,                     0.9,
    inf_sd_initial              = 0.6,                     0.6,
@@ -100,7 +100,7 @@
    cutoff                          = 0.2,
    sort_obs_inc                    = .false.,
    spread_restoration              = .false.,
-   sampling_error_correction       = .falsej.,
+   sampling_error_correction       = .true.,
    adaptive_localization_threshold = -1,
    output_localization_diagnostics = .false.,
    localization_diagnostics_file   = 'localization_diagnostics',
